@@ -103,3 +103,6 @@ See [DEPLOY.md](DEPLOY.md).
 ```bash
 pip install pytest && python -m pytest -q
 ```
+
+## License
+[MIT](LICENSE)
