@@ -1,0 +1,22 @@
+services:
+  bot:
+    build: .
+    container_name: gmail-bot
+    restart: unless-stopped
+    env_file: .env            # secrets stay out of the image
+    volumes:
+      - ./data:/data          # encrypted token, database, triage rules
+    # No ports are published: the bot only makes outbound connections.
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 400m
+    pids_limit: 100
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

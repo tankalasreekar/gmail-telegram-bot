@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+token.enc
+data/
+triage_rules.txt
+sender_stats.json
+__pycache__/
+.pytest_cache/
+.venv/
+client_secret*.json
+legacy/
+site/
+.DS_Store
