@@ -14,3 +14,4 @@ client_secret*.json
 legacy/
 site/
 .DS_Store
+screenshots/
